@@ -1,0 +1,42 @@
+import type { ResourceDef } from "./types";
+
+const R = (id: number, title: string, provider: string, url: string, type: string, level: string, free: boolean, skillKeys: string[], description: string): ResourceDef =>
+  ({ id, title, provider, url, type, level, free, skillKeys, description });
+
+export const RESOURCES: ResourceDef[] = [
+  R(1, "CS50x: Introduction to Computer Science", "Harvard / edX", "https://cs50.harvard.edu/x/", "course", "beginner", true, ["cpp", "python", "problemSolving"], "The gold-standard intro to programming and computational thinking."),
+  R(2, "Responsive Web Design Certification", "freeCodeCamp", "https://www.freecodecamp.org/learn/2022/responsive-web-design/", "course", "beginner", true, ["javascript", "uiDesign"], "Hands-on HTML/CSS projects building real pages."),
+  R(3, "JavaScript Algorithms & Data Structures", "freeCodeCamp", "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/", "course", "beginner", true, ["javascript", "problemSolving"], "300 hours of JS practice with algorithmic challenges."),
+  R(4, "The Odin Project (Full Stack)", "The Odin Project", "https://www.theodinproject.com/", "course", "beginner", true, ["javascript", "git", "sql"], "Open-source full-stack curriculum with portfolio projects."),
+  R(5, "Kaggle Learn: Python", "Kaggle", "https://www.kaggle.com/learn/python", "course", "beginner", true, ["python"], "Fast, practical Python for data work."),
+  R(6, "Kaggle Learn: Pandas", "Kaggle", "https://www.kaggle.com/learn/pandas", "course", "beginner", true, ["dataAnalysis", "python"], "Data wrangling with the most-used analysis library."),
+  R(7, "Kaggle Learn: Intro to Machine Learning", "Kaggle", "https://www.kaggle.com/learn/intro-to-machine-learning", "course", "intermediate", true, ["machineLearning"], "Build and validate your first models."),
+  R(8, "Kaggle Learn: Intermediate Machine Learning", "Kaggle", "https://www.kaggle.com/learn/intermediate-machine-learning", "course", "intermediate", true, ["machineLearning", "dataAnalysis"], "Missing values, pipelines, leakage and XGBoost."),
+  R(9, "Machine Learning Specialization", "DeepLearning.AI / Coursera", "https://www.coursera.org/specializations/machine-learning-introduction", "course", "intermediate", true, ["machineLearning", "statistics"], "Andrew Ng's foundational ML course (free to audit)."),
+  R(10, "Deep Learning Specialization", "DeepLearning.AI / Coursera", "https://www.coursera.org/specializations/deep-learning", "course", "advanced", true, ["deepLearning", "machineLearning"], "Neural networks, CNNs, sequence models (free to audit)."),
+  R(11, "StatQuest: Statistics Fundamentals", "Josh Starmer / YouTube", "https://www.youtube.com/@statquest", "practice", "beginner", true, ["statistics"], "Statistics explained clearly, one concept at a time."),
+  R(12, "Essence of Linear Algebra", "3Blue1Brown / YouTube", "https://www.3blue1brown.com/topics/linear-algebra", "practice", "beginner", true, ["linearAlgebra", "math"], "Visual intuition for vectors, matrices and transformations."),
+  R(13, "AWS Cloud Practitioner Essentials", "AWS Skill Builder", "https://explore.skillbuilder.aws/", "course", "beginner", true, ["cloudPlatforms"], "Free official cloud fundamentals training."),
+  R(14, "Docker: Get Started", "Docker Docs", "https://docs.docker.com/get-started/", "course", "beginner", true, ["docker", "linux"], "Containerize your first application."),
+  R(15, "Kubernetes Basics", "Kubernetes.io", "https://kubernetes.io/docs/tutorials/kubernetes-basics/", "course", "intermediate", true, ["kubernetes"], "Official interactive orchestration tutorial."),
+  R(16, "Terraform Tutorials", "HashiCorp Developer", "https://developer.hashicorp.com/terraform/tutorials", "course", "intermediate", true, ["iac", "cloudPlatforms"], "Infrastructure as code from first apply to modules."),
+  R(17, "TryHackMe: Security & Pentesting Paths", "TryHackMe", "https://tryhackme.com/", "practice", "beginner", true, ["networkSecurity", "ethicalHacking", "linux"], "Guided hands-on labs in a browser-based attack box."),
+  R(18, "Web Security Academy", "PortSwigger", "https://portswigger.net/web-security", "practice", "intermediate", true, ["ethicalHacking", "networkSecurity"], "Free labs on SQLi, XSS, auth and more from Burp's makers."),
+  R(19, "Google Cybersecurity Certificate", "Google / Coursera", "https://www.coursera.org/professional-certificates/google-cybersecurity", "certification", "beginner", false, ["networkSecurity", "incidentResponse", "linux"], "Job-ready security fundamentals with SIEM and Python labs."),
+  R(20, "Google UX Design Certificate", "Google / Coursera", "https://www.coursera.org/professional-certificates/google-ux-design", "certification", "beginner", false, ["uiDesign", "uxResearch", "figma", "prototyping"], "Portfolio-driven UX program: research, wireframe, test."),
+  R(21, "Figma Learn: Design Basics", "Figma", "https://help.figma.com/hc/en-us/categories/360002051613", "course", "beginner", true, ["figma", "uiDesign", "prototyping"], "Official tutorials for the industry-standard design tool."),
+  R(22, "Refactoring UI", "Adam Wathan & Steve Schoger", "https://www.refactoringui.com/", "book", "intermediate", false, ["uiDesign", "visualDesign"], "Tactical design tricks that instantly improve interfaces."),
+  R(23, "Google Project Management Certificate", "Google / Coursera", "https://www.coursera.org/professional-certificates/google-project-management", "certification", "beginner", false, ["projectManagement", "communication", "leadership"], "Agile and traditional PM foundations."),
+  R(24, "HubSpot Academy: Digital Marketing", "HubSpot", "https://academy.hubspot.com/courses/digital-marketing", "course", "beginner", true, ["seo", "contentWriting", "webAnalytics"], "Free certification on content, social and search marketing."),
+  R(25, "Google Digital Garage: Fundamentals of Digital Marketing", "Google", "https://learndigital.withgoogle.com/digitalgarage", "course", "beginner", true, ["seo", "webAnalytics", "marketResearch"], "26 modules with a free accredited certificate."),
+  R(26, "Google Data Analytics Certificate", "Google / Coursera", "https://www.coursera.org/professional-certificates/google-data-analytics", "certification", "beginner", false, ["sql", "dataAnalysis", "dataViz"], "Spreadsheets, SQL, R and visualization case study."),
+  R(27, "CFI: Financial Modeling & Valuation (FMVA)", "Corporate Finance Institute", "https://corporatefinanceinstitute.com/certifications/fmva/", "certification", "intermediate", false, ["financialModeling", "accounting"], "Build 3-statement models, DCFs and comps in Excel."),
+  R(28, "Unity Learn: Junior Programmer Pathway", "Unity", "https://learn.unity.com/pathway/junior-programmer", "course", "beginner", true, ["gameEngines", "gameDesign"], "Official free pathway to coding gameplay in C#."),
+  R(29, "Unreal Engine Learning Library", "Epic Games", "https://dev.epicgames.com/community/unreal-engine/learning", "course", "intermediate", true, ["gameEngines", "graphicsProgramming"], "Free official courses on Blueprints, C++ and rendering."),
+  R(30, "Arduino Project Hub", "Arduino", "https://projecthub.arduino.cc/", "practice", "beginner", true, ["electronics", "embeddedSystems", "cpp"], "Thousands of build-along hardware projects."),
+  R(31, "ROS 2 Official Tutorials", "Open Robotics", "https://docs.ros.org/en/rolling/Tutorials.html", "course", "intermediate", true, ["embeddedSystems", "controlSystems", "python"], "Robot middleware: nodes, topics, navigation and simulation."),
+  R(32, "SQLBolt: Interactive SQL Lessons", "SQLBolt", "https://sqlbolt.com/", "practice", "beginner", true, ["sql"], "Learn SQL by writing queries in the browser."),
+  R(33, "GitHub Skills", "GitHub", "https://skills.github.com/", "practice", "beginner", true, ["git"], "Interactive courses on commits, PRs and actions."),
+  R(34, "Full Stack Open", "University of Helsinki", "https://fullstackopen.com/en/", "course", "intermediate", true, ["javascript", "sql", "git", "docker"], "Deep modern React/Node/GraphQL university course, free."),
+  R(35, "Hugging Face NLP Course", "Hugging Face", "https://huggingface.co/learn/nlp-course", "course", "intermediate", true, ["nlp", "deepLearning"], "Transformers, tokenizers and fine-tuning in practice."),
+];
